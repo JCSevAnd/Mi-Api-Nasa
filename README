@@ -1,0 +1,4 @@
+# Descripción
+Esta aplicación de Android consume la API pública de la NASA.
+- Muestra una foto astronómica aleatoria y proporciona información (APOD).
+- Consulta a la API NeoWs para mostrar información sobre asteroides cercanos a la Tierra.
